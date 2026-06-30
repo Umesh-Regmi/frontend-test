@@ -10,7 +10,8 @@ const AboutMe = () => {
         <h3>Data Science Developer</h3>
         <p>
           I am interested learning new
-          technologies.kdskdhdkfhskfjdkdsjkfkjfldsdkfkdlsjdfjd
+          technologies.kdskdhdkfhskfjdkdsjkfkjfldsdkfkdlsjdfjd. I am changing
+          code as my needed
         </p>
       </div>
     </div>
